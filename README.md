@@ -1,4 +1,4 @@
-# G'MIC Studio
+# Krita G'MIC Studio
 
 A Krita plugin that gives you G'MIC filters in a docker panel, with a live preview.
 
