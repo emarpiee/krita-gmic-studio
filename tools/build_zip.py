@@ -1,11 +1,13 @@
 #!/usr/bin/env python3
-"""Build dist/krita-gmic_studio-plugin.zip, installable via Tools > Scripts > Import Python Plugin from File."""
+"""Build dist/krita-gmic_studio-plugin[-VERSION].zip (optional version argument), installable via Tools > Scripts > Import Python Plugin from File."""
 import os
+import sys
 import zipfile
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 SRC = os.path.join(ROOT, "pykrita")
-OUT = os.path.join(ROOT, "dist", "krita-gmic_studio-plugin.zip")
+VERSION = sys.argv[1] if len(sys.argv) > 1 else ""
+OUT = os.path.join(ROOT, "dist", "krita-gmic_studio-plugin%s.zip" % ("-" + VERSION if VERSION else ""))
 
 
 def main():

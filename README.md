@@ -58,7 +58,7 @@ Krita's built-in G'MIC window blocks Krita while it is open. G'MIC Studio is a d
 
 ## Install
 
-1. Build the plugin file: `python3 tools/build_zip.py`. This creates `dist/krita-gmic_studio-plugin.zip`.
+1. Build the plugin file: `python3 tools/build_zip.py`. This creates `dist/krita-gmic_studio-plugin.zip` (pass a version, e.g. `python3 tools/build_zip.py v0.2.0`, to get `dist/krita-gmic_studio-plugin-v0.2.0.zip`).
 2. In Krita, go to *Tools > Scripts > Import Python Plugin from File* and choose the zip.
 3. Enable "G'MIC Studio" in the Python Plugin Manager and restart Krita.
 4. Open the docker: *Settings > Dockers > G'MIC Studio*.
