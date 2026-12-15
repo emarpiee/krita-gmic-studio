@@ -150,7 +150,8 @@ class DockWidget(QtWidgets.QDockWidget):
 
 
 class DockWidgetFactoryBase:
-    DockRight = 2
+    class DockPosition:      # Krita 6 has only the scoped name
+        DockRight = 2
 
 
 class DockWidgetFactory:
